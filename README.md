@@ -100,20 +100,55 @@ Diseño flujos que eliminan tareas manuales y vigilan la infraestructura sin que
 
 ### Open Source
 
-**vertice-automations** · _[github.com/miguelmartt/vertice-automations](https://github.com/miguelmartt/vertice-automations)_
-> Repositorio público con mis automatizaciones, listas para instalar en cualquier servidor: servicios pequeños de Python gestionados por systemd, sin plataformas ni dependencias. VertiGuard, avisos del formulario web a Telegram, un asistente personal y un kit para agencias. Documentación bilingüe, tests y CI que busca credenciales filtradas.
+Seis proyectos con licencia MIT, probados y documentados en español. Cuento las decisiones técnicas de cada uno en [verticedev.es/portfolio](https://verticedev.es/portfolio).
+
+**vertice-content-agent** · _[github.com/miguelmartt/vertice-content-agent](https://github.com/miguelmartt/vertice-content-agent)_
+> Agente que lleva el blog de una web desde un VPS: mira en Search Console qué busca la gente, propone temas por Telegram, redacta con Claude Code y abre un pull request. Sirve para blogs en Markdown y en Laravel, y no publica nada sin aprobación. **Es el que lleva el blog de [verticedev.es](https://verticedev.es/blog).**
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
 ![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+**vertice-linkedin-agent** · _[github.com/miguelmartt/vertice-linkedin-agent](https://github.com/miguelmartt/vertice-linkedin-agent)_
+> Prepara mis posts de LinkedIn: busca novedades de IA y desarrollo, redacta con Claude Code, hace la imagen o el carrusel y me lo manda a Telegram. Solo sale lo que apruebo. **En producción en mi VPS.**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**vpsdoctor-mcp** · _[github.com/miguelmartt/vpsdoctor-mcp](https://github.com/miguelmartt/vpsdoctor-mcp)_
+> Servidor MCP para cuidar de un VPS desde Claude, Cursor u otro cliente de IA: estado, logs, puertos, disco, contenedores y actualizaciones, por SSH. La IA nunca tiene una consola, y reiniciar un servicio o desbanear una IP pide confirmación.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**vertice-automations** · _[github.com/miguelmartt/vertice-automations](https://github.com/miguelmartt/vertice-automations)_
+> Mis automatizaciones, listas para instalar en cualquier servidor: servicios pequeños de Python gestionados por systemd, sin plataformas ni dependencias. VertiGuard, avisos del formulario web a Telegram, un asistente personal y un kit para agencias. Documentación bilingüe, tests y CI que busca credenciales filtradas.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![systemd](https://img.shields.io/badge/systemd-201A1A?style=flat-square&logo=linux&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
+
+**notion-wp-blog-agent** · _[github.com/miguelmartt/notion-wp-blog-agent](https://github.com/miguelmartt/notion-wp-blog-agent)_
+> Convierte una fila de Notion en un borrador de WordPress: investiga en Google, redacta con OpenAI, Claude o Gemini siguiendo la guía de estilo de cada web y avisa por Telegram. Publicar es siempre cosa tuya.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
+![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 **biwenger-agent** · _[github.com/miguelmartt/biwenger-agent](https://github.com/miguelmartt/biwenger-agent)_
-> Bot de Telegram para jugar a Biwenger (fantasy football) de forma más óptima, desplegado en Docker sobre mi propio VPS.
+> Bot de Telegram para Biwenger, el fantasy de LaLiga: calcula el mejor once, busca chollos y vigila a los rivales, con un predictor de puntos medido con partidos ya jugados. Tú confirmas cada acción. **Desplegado con Docker en mi VPS.**
 
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![License: MIT](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 
 ---
 
